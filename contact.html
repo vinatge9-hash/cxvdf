@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - MediCare Health Clinic</title>
+  <meta name="description" content="Get in touch with MediCare Health Clinic to schedule appointments, ask questions, or request telemedicine support." />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans text-gray-900 bg-white">
+  <!-- Navigation -->
+  <nav class="bg-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between h-16">
+        <div class="flex-shrink-0 flex items-center">
+          <a href="index.html" class="text-2xl font-bold text-blue-700">MediCare Health Clinic</a>
+        </div>
+        <div class="hidden md:flex md:items-center md:space-x-6">
+          <a href="index.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium">Home</a>
+          <a href="about.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium">About</a>
+          <a href="services.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium">Services</a>
+          <a href="contact.html" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium">Contact</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+      <section>
+        <h1 class="text-3xl font-semibold text-gray-800 mb-4">Contact MediCare Health Clinic</h1>
+        <p class="text-gray-700 mb-6">Have a question or want to book an appointment? Send us a message and we’ll respond promptly.</p>
+        <form action="#" method="post" class="space-y-4">
+          <div>
+            <label class="block text-sm font-medium text-gray-700">Full Name</label>
+            <input type="text" name="name" class="mt-1 w-full border border-gray-300 rounded-md p-2" required />
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700">Email</label>
+            <input type="email" name="email" class="mt-1 w-full border border-gray-300 rounded-md p-2" required />
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700">Phone</label>
+            <input type="tel" name="phone" class="mt-1 w-full border border-gray-300 rounded-md p-2" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700">Reason for Contact</label>
+            <select name="reason" class="mt-1 w-full border border-gray-300 rounded-md p-2">
+              <option>General Inquiry</option>
+              <option>Appointment Request</option>
+              <option>Telemedicine</option>
+              <option>Billing</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700">Message</label>
+            <textarea name="message" rows="4" class="mt-1 w-full border border-gray-300 rounded-md p-2"></textarea>
+          </div>
+          <button type="submit" class="px-6 py-3 bg-blue-700 text-white rounded-md font-semibold hover:bg-blue-800 transition-all duration-300">Send Message</button>
+        </form>
+      </section>
+      <section>
+        <h2 class="text-2xl font-semibold text-gray-800 mb-3">Our Location</h2>
+        <p class="text-gray-700 mb-4">MediCare Health Clinic</p>
+        <p class="text-gray-700 mb-4">123 Health Ave, Suite 200</p>
+        <p class="text-gray-700 mb-4">Cityville, ST 12345</p>
+        <div class="w-full h-48 bg-gray-200 rounded-md flex items-center justify-center text-gray-600">Map placeholder</div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-blue-900 text-white mt-8">
+    <div class="max-w-7xl mx-auto px-4 py-6 text-sm text-gray-200 text-center">© 2025 MediCare Health Clinic. All rights reserved.</div>
+  </footer>
+</body>
+</html>
